@@ -1,0 +1,1 @@
+systemctl status nginx --> Con este comnado podemos ver el estado en el que se encuentra el servidor.
